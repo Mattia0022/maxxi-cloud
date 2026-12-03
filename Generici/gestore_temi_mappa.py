@@ -29,24 +29,24 @@ class GestoreLayerTemi(QDialog):
         # Barra superiore
         lay_top = QHBoxLayout()
 
-        btn_nuovo = QPushButton("➕ Crea Nuovo Tema")
+        btn_nuovo = QPushButton("+ Crea Nuovo Tema")
         btn_nuovo.setStyleSheet("background-color: #e1f5fe; font-weight: bold; padding: 6px; border-radius: 4px;")
         btn_nuovo.clicked.connect(self.crea_tema)
         lay_top.addWidget(btn_nuovo)
 
-        btn_elimina = QPushButton("🗑️ Elimina Tema...")
+        btn_elimina = QPushButton("Elimina Tema...")
         btn_elimina.setStyleSheet("background-color: #ffebee; font-weight: bold; padding: 6px; border-radius: 4px;")
         btn_elimina.clicked.connect(self.elimina_tema)
         lay_top.addWidget(btn_elimina)
 
-        btn_annulla = QPushButton("↩️ Annulla Modifiche")
+        btn_annulla = QPushButton("Annulla Modifiche")
         btn_annulla.setStyleSheet("background-color: #fffde7; font-weight: bold; padding: 6px; border-radius: 4px;")
         btn_annulla.clicked.connect(self.annulla_modifiche)
         lay_top.addWidget(btn_annulla)
 
         lay_top.addStretch()
 
-        btn_salva = QPushButton("💾 Salva Modifiche nei Temi")
+        btn_salva = QPushButton("Salva Modifiche nei Temi")
         btn_salva.setStyleSheet("background-color: #e8f5e9; font-weight: bold; padding: 8px 14px; border-radius: 4px;")
         btn_salva.clicked.connect(self.salva_modifiche)
         lay_top.addWidget(btn_salva)
@@ -59,10 +59,10 @@ class GestoreLayerTemi(QDialog):
 
         # Colonna 1: Layer
         lay_sinistra = QVBoxLayout()
-        lay_sinistra.addWidget(QLabel("<b>1. Seleziona uno o più Layer:</b>"))
+        lay_sinistra.addWidget(QLabel("<b>1. Seleziona uno o piu Layer:</b>"))
 
         self.search_layer = QLineEdit()
-        self.search_layer.setPlaceholderText("🔍 Cerca layer...")
+        self.search_layer.setPlaceholderText("Cerca layer...")
         self.search_layer.textChanged.connect(self.filtra_layer)
         lay_sinistra.addWidget(self.search_layer)
 
@@ -78,7 +78,7 @@ class GestoreLayerTemi(QDialog):
         lay_centro.addWidget(QLabel("<b>2. Aggiungi o rimuovi dai Temi:</b>"))
 
         self.search_tema = QLineEdit()
-        self.search_tema.setPlaceholderText("🔍 Cerca tema...")
+        self.search_tema.setPlaceholderText("Cerca tema...")
         self.search_tema.textChanged.connect(self.filtra_temi)
         lay_centro.addWidget(self.search_tema)
 
@@ -87,9 +87,9 @@ class GestoreLayerTemi(QDialog):
         lay_centro.addWidget(self.list_temi)
 
         lay_temi_rec = QHBoxLayout()
-        btn_tutti_si = QPushButton("✔ Spunta Tutti")
+        btn_tutti_si = QPushButton("Spunta Tutti")
         btn_tutti_si.clicked.connect(lambda: self.imposta_tutti_temi(True))
-        btn_tutti_no = QPushButton("✖ Togli Tutti")
+        btn_tutti_no = QPushButton("Togli Tutti")
         btn_tutti_no.clicked.connect(lambda: self.imposta_tutti_temi(False))
         lay_temi_rec.addWidget(btn_tutti_si)
         lay_temi_rec.addWidget(btn_tutti_no)
@@ -99,20 +99,21 @@ class GestoreLayerTemi(QDialog):
 
         # Colonna 3: Guida rapida
         lay_destra = QVBoxLayout()
-        lay_destra.addWidget(QLabel("<b>ℹ️ Guida Rapida:</b>"))
+        lay_destra.addWidget(QLabel("<b>Guida Rapida:</b>"))
 
         guida_browser = QTextBrowser()
         guida_browser.setOpenExternalLinks(True)
-        guida_browser.setHtml("""
-            <h3 style='color: #0277bd; margin-top: 0;'>Uso rapido</h3>
-            <ol>
-                <li>Seleziona 1 o più <b>layer</b> a sinistra (<code>CTRL</code> / <code>SHIFT</code>).</li>
-                <li>Spunta i <b>temi</b> per aggiungere i layer, o togli la spunta per rimuoverli.</li>
-                <li>Se una casella è <b>mista</b>, il tema è attivo solo su alcuni dei layer selezionati.</li>
-                <li>Quando attivi un layer, vengono accesi anche i suoi <b>gruppi genitori</b> così resta visibile anche nel layout di stampa.</li>
-                <li>Clicca <b>💾 Salva Modifiche nei Temi</b> per applicare le modifiche.</li>
-            </ol>
-        """)
+        html_guida = "".join([
+            "<h3 style='color: #0277bd; margin-top: 0;'>Uso rapido</h3>",
+            "<ol>",
+            "<li>Seleziona 1 o piu <b>layer</b> a sinistra (<code>CTRL</code> / <code>SHIFT</code>).</li>",
+            "<li>Spunta i <b>temi</b> per aggiungere i layer, o togli la spunta per rimuoverli.</li>",
+            "<li>Se una casella e <b>mista</b>, il tema e attivo solo su alcuni dei layer selezionati.</li>",
+            "<li>Quando attivi un layer, vengono accesi anche i suoi <b>gruppi genitori</b> cosi resta visibile anche nel layout di stampa.</li>",
+            "<li>Clicca <b>Salva Modifiche nei Temi</b> per applicare le modifiche.</li>",
+            "</ol>"
+        ])
+        guida_browser.setHtml(html_guida)
         lay_destra.addWidget(guida_browser)
 
         lay_split.addLayout(lay_destra, 1)
@@ -165,7 +166,7 @@ class GestoreLayerTemi(QDialog):
             if isinstance(child, QgsLayerTreeLayer):
                 layer = child.layer()
                 if layer:
-                    item = QListWidgetItem(f"📄 {layer.name()}")
+                    item = QListWidgetItem(layer.name())
                     item.setData(Qt.UserRole, layer.id())
                     self.list_layers.addItem(item)
             elif hasattr(child, "children"):
@@ -283,7 +284,7 @@ class GestoreLayerTemi(QDialog):
         if ok and nome.strip():
             nome = nome.strip()
             if self.themes.hasMapTheme(nome):
-                QMessageBox.warning(self, "Errore", "Esiste già un tema con questo nome.")
+                QMessageBox.warning(self, "Errore", "Esiste gia un tema con questo nome.")
                 return
 
             root = self.project.layerTreeRoot()

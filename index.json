@@ -2,18 +2,18 @@
   "Generici": {
     "Modifica Layer a Legenda": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Modifica%20Layer%20a%20Legenda.py",
-      "descrizione": "Permette di aggiungere o rimuovere in modo mirato un layer selezionato dalle singole legende di uno o piu layout di stampa prescelti, con ricerca rapida e aggiornamento istantaneo.",
+      "descrizione": "Permette di aggiungere o rimuovere in modo mirato un layer selezionato dalle singole legende di uno o più layout di stampa prescelti, con ricerca rapida e aggiornamento istantaneo.",
       "guida": "1. Avvia lo script, scegli l'operazione (aggiungi o rimuovi) e seleziona il layer tramite la ricerca rapida.<br>2. Seleziona i layout di stampa desiderati.<br>3. Scegli le specifiche legende da modificare e conferma per aggiornare le tavole."
     },
     "Gestore Temi Mappa": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/gestore_temi_mappa.py",
-      "descrizione": "Automatizza la gestione dei temi di mappa e controlla istantaneamente la visibilita dei layer tematici nel progetto QGIS attivo.",
+      "descrizione": "Automatizza la gestione dei temi di mappa e controlla istantaneamente la visibilità dei layer tematici nel progetto QGIS attivo.",
       "guida": "1. Apri lo strumento dal pannello principale.<br>2. Seleziona il tema desiderato dall'elenco a discesa.<br>3. Applica la configurazione per aggiornare la vista mappa."
     },
     "Esportazione Layout in PNG o PDF": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Esportazione%20Layout%20in%20PNG%20o%20PDF.py",
       "descrizione": "Esporta in blocco tutti i layout di stampa configurati in file immagine PNG o in PDF ad altissima risoluzione, ideali per report e presentazioni tecniche.",
-      "guida": "1. Seleziona i layout di stampa desiderati (usa CTRL o SHIFT per selezioni multiple).<br>2. Imposta la risoluzione (DPI) e la cartella di destinazione.<br>3. Clicca su Esporta PNG o Esporta PDF per avviare il processo."
+      "guida": "1. Seleziona i layout di stampa desiderati (usa CTRL o SHIFT per selezioni multiple).<br>2. Imposta la risoluzione (DPI) e la cartella di destinazione.<br>3. Clicca su 'Esporta PNG' o 'Esporta PDF' per avviare il processo."
     },
     "Modifica Simbologia Layer": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Modifica%20simbologia%20dei%20layer.py",
@@ -33,21 +33,4 @@
   },
   "Ambiente": {
     "Salvataggio di WFS e WMS in locale": {
-      "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Ambiente/Salvataggio%20di%20WFS%20e%20WMS%20in%20locale.py",
-      "descrizione": "Permette di scegliere sorgenti WFS, verificarne lo stato con un health check, selezionare un'area personalizzata disegnandola a mano sulla mappa e scaricare i layer in GeoPackage individuali.",
-      "guida": "1. Seleziona una sorgente dalla lista o esegui il controllo dello stato dei link.<br>2. Scegli i layer da scaricare e disegna l'area personalizzata sulla mappa.<br>3. Seleziona la cartella di output per salvare i GeoPackage."
-    },
-    "Ritaglio in serie di file su QGIS": {
-      "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Ambiente/Ritaglio%20in%20serie%20di%20file%20su%20QGIS.py",
-      "descrizione": "Ritaglia in serie uno o piu layer raster utilizzando un layer poligonale come maschera, con interfaccia di ricerca e salvataggio automatico.",
-      "guida": "1. Avvia lo script e seleziona i layer raster da ritagliare usando la ricerca.<br>2. Seleziona il layer poligonale di maschera.<br>3. Scegli la cartella di output e decidi se aggiungere il suffisso per completare il processo."
-    },
-    "Cropt immagine ed inserimento in layout di stampa": {
-      "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Ambiente/Cropt%20immagine%20ed%20inserimento%20in%20layout%20di%20stampa.py",
-      "descrizione": "Ritaglia in serie le legende da immagini di tavole con interfaccia interattiva e le inserisce automaticamente nei layout di stampa corrispondenti di QGIS.",
-      "guida": "1. Seleziona le immagini delle tavole e la cartella di output.<br>2. Ritaglia la legenda (puoi riutilizzare il ritaglio precedente per i file successivi).<br>3. Scegli se inserire automaticamente le immagini risultanti nei layout di stampa."
-    },
-    "Duplicazione e aggiornamento layout in serie": {
-      "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Ambiente/Duplicazione%20e%20aggiornamento%20layout%20in%20serie.py",
-      "descrizione": "Duplica un layout master di stampa in serie associandolo a differenti temi mappa, aggiornando selettivamente le singole mappe interne con una comoda interfaccia guidata.",
-      "guida": "1. Seleziona il layout master di partenza e le mappe interne da aggiornare.<br>2. Inserisci il prefisso desiderato per i nuovi layout.<br>3. Spunta i temi mappa da elaborare e avvia la duplicazione
+      "url": "

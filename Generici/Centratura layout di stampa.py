@@ -141,11 +141,10 @@ class SelezionaLayoutDialog(QDialog):
         self.list_layouts.blockSignals(False)
 
     def get_selected_layouts(self):
-        selezionati = [
+        return [
             item.data(Qt.UserRole)
             for item in self.list_layouts.selectedItems()
         ]
-        return selezionati
 
 
 class SelezionaPunto(QgsMapToolEmitPoint):
@@ -173,16 +172,16 @@ class SelezionaPunto(QgsMapToolEmitPoint):
         print("CRS =", crs_authid)
         print("==============================================")
 
+        msg_conferma = " ".join([
+            f"Hai selezionato il punto:\n\nX = {x:.3f}\nY = {y:.3f}\n",
+            f"CRS = {crs_authid}\n\n",
+            "Vuoi scegliere quali layout centrare su questo punto?"
+        ])
+
         risposta = QMessageBox.question(
             iface.mainWindow(),
             "Punto di centratura",
-            (
-                "Hai selezionato il seguente punto:\n\n"
-                f"X = {x:.3f}\n"
-                f"Y = {y:.3f}\n\n"
-                f"CRS = {crs_authid}\n\n"
-                "Vuoi scegliere quali layout centrare su questo punto?"
-            ),
+            msg_conferma,
             QMessageBox.Yes | QMessageBox.No,
             QMessageBox.Yes
         )
@@ -263,13 +262,13 @@ def centra_layout_selezionati(punto_progetto, layouts_selezionati):
 
     project.setDirty(True)
 
-    msg = (
-        "CENTRATURA COMPLETATA\n\n"
-        f"Layout elaborati: {n_layout}\n"
-        f"Mappe centrate: {n_mappe}\n"
-        f"Mappe atlante saltate: {n_saltate_atlante}\n\n"
+    msg = " ".join([
+        "CENTRATURA COMPLETATA\n\n",
+        f"Layout elaborati: {n_layout}\n",
+        f"Mappe centrate: {n_mappe}\n",
+        f"Mappe atlante saltate: {n_saltate_atlante}\n\n",
         "La scala originale delle mappe NON e stata modificata."
-    )
+    ])
 
     QMessageBox.information(iface.mainWindow(), "Operazione completata", msg)
 
@@ -297,4 +296,5 @@ def run():
     print("==============================================")
 
 
-run()
+if __name__ == "__main__":
+    run()

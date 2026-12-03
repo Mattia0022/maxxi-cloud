@@ -7,13 +7,13 @@
     },
     "Gestore Temi Mappa": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/gestore_temi_mappa.py",
-      "descrizione": "Automatizza la gestione dei temi di mappa e controlla istantaneamente la visibilita dei layer tematici nel progetto QGIS attivo.",
+      "descrizione": "Automatizza la gestione dei temi di mappa e controlla istantaneamente la visibilità dei layer tematici nel progetto QGIS attivo.",
       "guida": "1. Apri lo strumento dal pannello principale.<br>2. Seleziona il tema desiderato dall'elenco a discesa.<br>3. Applica la configurazione per aggiornare la vista mappa."
     },
     "Esportazione Layout in PNG o PDF": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Esportazione%20Layout%20in%20PNG%20o%20PDF.py",
       "descrizione": "Esporta in blocco tutti i layout di stampa configurati in file immagine PNG o in PDF ad altissima risoluzione, ideali per report e presentazioni tecniche.",
-      "guida": "1. Seleziona i layout di stampa desiderati (usa CTRL o SHIFT per selezioni multiple).<br>2. Imposta la risoluzione (DPI) e la cartella di destinazione.<br>3. Clicca su Esporta PNG o Esporta PDF per avviare il processo."
+      "guida": "1. Seleziona i layout di stampa desiderati (usa CTRL o SHIFT per selezioni multiple).<br>2. Imposta la risoluzione (DPI) e la cartella di destinazione.<br>3. Clicca su 'Esporta PNG' o 'Esporta PDF' per avviare il processo."
     },
     "Modifica Simbologia Layer": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Modifica%20simbologia%20dei%20layer.py",
@@ -28,7 +28,7 @@
     "Centratura layout di stampa": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Generici/Centratura%20layout%20di%20stampa.py",
       "descrizione": "Permette di selezionare un punto sulla mappa e centrare le mappe dei layout di stampa scelti mantenendo inalterata la scala originale.",
-      "guida": "1. Avvia lo strumento e clicca sulla mappa nel punto desiderato (tasto destro per annullare).<br>2. Conferma le coordinate e seleziona i layout da centrare.<br>3. Conferma per aggiornare le estensioni delle mappe."
+      "guida": "1. Avvia lo strumento e clicca sulla mappa nel punto desiderato.<br>2. Conferma le coordinate e seleziona i layout da centrare.<br>3. Conferma per aggiornare le estensioni delle mappe."
     }
   },
   "Ambiente": {
@@ -39,7 +39,7 @@
     },
     "Ritaglio in serie di file su QGIS": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Ambiente/Ritaglio%20in%20serie%20di%20file%20su%20QGIS.py",
-      "descrizione": "Ritaglia in serie uno o piu layer raster utilizzando un layer poligonale come maschera, con interfaccia di ricerca e salvataggio automatico.",
+      "descrizione": "Ritaglia in serie uno o più layer raster utilizzando un layer poligonale come maschera, con interfaccia di ricerca e salvataggio automatico.",
       "guida": "1. Avvia lo script e seleziona i layer raster da ritagliare usando la ricerca.<br>2. Seleziona il layer poligonale di maschera.<br>3. Scegli la cartella di output e decidi se aggiungere il suffisso per completare il processo."
     },
     "Cropt immagine ed inserimento in layout di stampa": {
@@ -70,7 +70,7 @@
     "Rinomina File Metashape": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Droni/rinomina_file_metashape.py",
       "descrizione": "Rinomina automaticamente e in blocco i file di piano o gli elaborati da Agisoft Metashape secondo le convenzioni di nomenclatura standard.",
-      "guida": "1. Seleziona la cartella di lavoro contenente i file da elaborare.<br>2. Controlla l'anteprima delle modifiche nella tabella di riscontro.<br>3. Clicca su Applica Rinominazione per confermare."
+      "guida": "1. Seleziona la cartella di lavoro contenente i file da elaborare.<br>2. Controlla l'anteprima delle modifiche nella tabella di riscontro.<br>3. Clicca su 'Applica Rinominazione' per confermare."
     },
     "Sezioni trasversali a partire dai punti GNSS": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Droni/Sezioni%20trasversali%20a%20partire%20dai%20punti%20GNSS.py",
@@ -83,7 +83,7 @@
     "Inserimento foto per etichette": {
       "url": "https://raw.githubusercontent.com/Mattia0022/maxxi-cloud/main/Strutture/Inserimento%20foto%20per%20etichette.py",
       "descrizione": "Crea o aggiorna i campi FOTO, POS_X e POS_Y in formato decimale su layer vettoriali multipli, associando automaticamente i percorsi delle immagini tramite corrispondenza di attributi.",
-      "guida": "1. Seleziona uno o piu layer vettoriali dalla lista (usa la ricerca rapida).<br>2. Scegli la colonna della tabella attributi da confrontare con i nomi delle foto.<br>3. Seleziona le immagini dal computer e avvia l'elaborazione."
+      "guida": "1. Seleziona uno o più layer vettoriali dalla lista (usa la ricerca rapida).<br>2. Scegli la colonna della tabella attributi da confrontare con i nomi delle foto.<br>3. Seleziona le immagini dal computer e avvia l'elaborazione."
     }
   }
 }
